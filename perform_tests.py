@@ -27,7 +27,7 @@ bs_price = calculate_black_scholes_price(S0, strike, sigma, T, r)
 print(f"Cena analityczna Blacka-Scholesa: {bs_price:.6f}\n")
 
 # Konfiguracja serii testowej
-test_paths = [500_000, 1_000_000]
+test_paths = [5_000_000]
 warmup_runs = 2
 measure_runs = 5
 

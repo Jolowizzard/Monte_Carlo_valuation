@@ -5,6 +5,7 @@
 #include <chrono>
 #include <cuda_runtime.h>
 #include <curand_kernel.h>
+#include "kernels.h"
 
 #define CUDA_CHECK(call) \
     do { \
@@ -107,7 +108,6 @@ float optionPriceEuropianCPU(
     }
     return sum / static_cast<float>(numberOfPaths);
 }
-
 
 int main(int argc, char* argv[]) {
     // Simulation parameters
